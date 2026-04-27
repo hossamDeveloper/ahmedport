@@ -1,0 +1,151 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 23% 96%;
+    --foreground: 0 0% 0%;
+    --card: 40 23% 96%;
+    --card-foreground: 0 0% 0%;
+    --popover: 40 23% 96%;
+    --popover-foreground: 0 0% 0%;
+    --primary: 0 0% 0%;
+    --primary-foreground: 40 23% 96%;
+    --secondary: 240 4.8% 95.9%;
+    --secondary-foreground: 240 5.9% 10%;
+    --muted: 240 4.8% 95.9%;
+    --muted-foreground: 240 3.8% 46.1%;
+    --accent: 240 4.8% 95.9%;
+    --accent-foreground: 240 5.9% 10%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 0%;
+    --input: 0 0% 0%;
+    --ring: 240 5.9% 10%;
+    --radius: 0.625rem;
+
+    --bg-warm: #f9f7f3;
+    --text-primary: #000000;
+    --text-accent: #ffffff;
+    --gradient-dark: #1a1a2e;
+
+    --font-serif: "Instrument Serif", Georgia, serif;
+    --font-sans: "Inter", "Helvetica Neue", Arial, sans-serif;
+    --font-mono: "Fragment Mono", "Roboto Mono", monospace;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--bg-warm);
+    color: var(--text-primary);
+    overflow-x: hidden;
+    cursor: none;
+  }
+
+  a, button {
+    cursor: none;
+  }
+}
+
+@layer components {
+  .font-serif {
+    font-family: var(--font-serif);
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+    letter-spacing: 0.04em;
+  }
+
+  .refraction-gradient {
+    background: linear-gradient(45deg, #fb5607, #ffbe0b, #ff006e, #8338ec, #3a86ff);
+    background-size: 300% 300%;
+    animation: gradient-rotate 8s ease infinite;
+  }
+
+  .gradient-text {
+    background: linear-gradient(45deg, #fb5607, #ffbe0b, #ff006e, #8338ec, #3a86ff);
+    background-size: 300% 300%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: gradient-rotate 8s ease infinite;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@keyframes gradient-rotate {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes ring-spin {
+  from { transform: perspective(600px) rotateY(-5deg) rotateX(5deg) rotateZ(0deg); }
+  to { transform: perspective(600px) rotateY(-5deg) rotateX(5deg) rotateZ(-360deg); }
+}
+
+@keyframes ring-spin-reverse {
+  from { transform: perspective(600px) rotateY(5deg) rotateX(-5deg) rotateZ(0deg); }
+  to { transform: perspective(600px) rotateY(5deg) rotateX(-5deg) rotateZ(360deg); }
+}
+
+@keyframes pulse-dot {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.4); opacity: 0.6; }
+}
+
+@keyframes bounce-chevron {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(8px); }
+}
+
+@keyframes float-ring-1 {
+  from { transform: perspective(600px) rotateY(-5deg) rotateX(5deg) rotateZ(0deg); }
+  to { transform: perspective(600px) rotateY(-5deg) rotateX(5deg) rotateZ(-360deg); }
+}
+
+@keyframes float-ring-2 {
+  from { transform: perspective(600px) rotateY(5deg) rotateX(-5deg) rotateZ(0deg); }
+  to { transform: perspective(600px) rotateY(5deg) rotateX(-5deg) rotateZ(360deg); }
+}
+
+@keyframes float-ring-3 {
+  from { transform: perspective(600px) rotateY(-3deg) rotateX(8deg) rotateZ(0deg); }
+  to { transform: perspective(600px) rotateY(-3deg) rotateX(8deg) rotateZ(-360deg); }
+}
+
+.progress-bar {
+  height: 4px;
+  background: linear-gradient(45deg, #fb5607, #ffbe0b, #ff006e, #8338ec, #3a86ff);
+  background-size: 300% 300%;
+  width: 0%;
+  transition: width 1s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.progress-bar.in-view {
+  width: var(--target-width);
+}
+
+@media (max-width: 768px) {
+  body {
+    cursor: auto;
+  }
+  a, button {
+    cursor: auto;
+  }
+}

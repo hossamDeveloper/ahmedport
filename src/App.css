@@ -1,0 +1,53 @@
+/* App-specific styles */
+
+/* Smooth scrolling override for Lenis */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+/* Refraction gradient hover for skill tags */
+.skill-tag:hover {
+  background: linear-gradient(45deg, #fb5607, #ffbe0b, #ff006e, #8338ec, #3a86ff);
+  background-size: 300% 300%;
+  animation: gradient-rotate 8s ease infinite;
+  color: white;
+  border-color: transparent;
+}
+
+/* Timeline dash accent */
+.text-gradient-orange {
+  color: #fb5607;
+}
+
+/* Ensure gradients display properly */
+.refraction-gradient {
+  will-change: background-position;
+}
+
+/* Selection color */
+::selection {
+  background-color: rgba(251, 86, 7, 0.2);
+  color: inherit;
+}
+
+/* Focus styles */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #3a86ff;
+  outline-offset: 2px;
+}
