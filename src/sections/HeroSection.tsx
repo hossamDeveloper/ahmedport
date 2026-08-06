@@ -48,10 +48,10 @@ export default function HeroSection() {
           {/* Metadata */}
           <div ref={metaRef} className="mb-8 space-y-2">
             <p className="font-mono text-xs tracking-widest text-black/60 uppercase">
-              System Administrator
+              Junior System Administrator
             </p>
             <p className="font-mono text-xs tracking-widest text-black/60 uppercase">
-              Cairo, Egypt
+              Maadi, Cairo, Egypt
             </p>
             <div className="flex items-center gap-2 pt-1">
               <span
@@ -59,7 +59,7 @@ export default function HeroSection() {
                 style={{ animation: "pulse-dot 2s ease-in-out infinite" }}
               />
               <span className="font-mono text-[10px] tracking-widest text-black/60">
-                [ AVAILABLE FOR HIRE ]
+                BE TELECOM
               </span>
             </div>
           </div>
@@ -86,8 +86,7 @@ export default function HeroSection() {
 
           {/* Tagline */}
           <p className="font-sans text-lg md:text-xl text-black/60 max-w-lg mb-10 leading-relaxed">
-            Managing and maintaining IT infrastructure with precision. Windows
-            Server, Microsoft 365, Exchange, and automation specialist.
+            System Administrator with strong experience managing and maintaining IT infrastructure. Skilled in Windows Server, Active Directory, Exchange, virtualization, and network security.
           </p>
 
           {/* CTAs */}

@@ -5,7 +5,7 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 gsap.registerPlugin(ScrollTrigger);
 
 const KEY_FACTS = [
-  { value: '5+', label: 'YEARS EXPERIENCE' },
+  { value: '4+', label: 'YEARS EXPERIENCE' },
   { value: '200+', label: 'TICKETS RESOLVED' },
   { value: '30%', label: 'DOWNTIME REDUCTION' },
 ];
@@ -90,18 +90,32 @@ export default function AboutSection() {
           {/* Right Column */}
           <div ref={rightColRef} className="md:col-span-7 space-y-6">
             <p className="font-sans text-lg text-black/70 leading-relaxed">
-              System Administrator with extensive hands-on experience in managing
-              enterprise IT infrastructure. I specialize in administering Windows
-              Server and Linux systems, ensuring high availability, optimal
-              performance, and robust security across the entire technology stack.
+              System Administrator with strong experience in managing and maintaining IT infrastructure. Skilled in administering servers including Windows Server and Linux systems, ensuring high availability and performance.
             </p>
             <p className="font-sans text-lg text-black/70 leading-relaxed">
-              From configuring Active Directory and managing Microsoft Exchange
-              environments to automating routine tasks with PowerShell, I bring a
-              proactive approach that reduces downtime and streamlines operations.
-              My work bridges on-premises and cloud infrastructure, with proven
-              expertise in hybrid Microsoft 365 deployments.
+              Proven ability to troubleshoot complex issues, enhance system security, and reduce downtime. Experienced in network services, system monitoring, user support, and hybrid Microsoft 365 environments.
             </p>
+
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4">
+              <div className="rounded-2xl border border-black/10 bg-white/70 p-4">
+                <p className="font-mono text-[10px] tracking-[0.26em] text-black/50 uppercase mb-2">
+                  Nationality
+                </p>
+                <p className="font-sans text-sm text-black">Egyptian</p>
+              </div>
+              <div className="rounded-2xl border border-black/10 bg-white/70 p-4">
+                <p className="font-mono text-[10px] tracking-[0.26em] text-black/50 uppercase mb-2">
+                  Date of Birth
+                </p>
+                <p className="font-sans text-sm text-black">15/5/1999</p>
+              </div>
+              <div className="rounded-2xl border border-black/10 bg-white/70 p-4">
+                <p className="font-mono text-[10px] tracking-[0.26em] text-black/50 uppercase mb-2">
+                  Military Service
+                </p>
+                <p className="font-sans text-sm text-black">Completed</p>
+              </div>
+            </div>
 
             {/* Key Facts */}
             <div

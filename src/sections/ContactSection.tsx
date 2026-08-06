@@ -94,19 +94,19 @@ export default function ContactSection() {
               <div className="flex items-center gap-4">
                 <Mail className="w-4 h-4 text-black/40" />
                 <span className="font-mono text-sm text-black/70">
-                  hh0798570@gmail.com
+                  ahmed4946@gmail.com
                 </span>
               </div>
               <div className="flex items-center gap-4">
                 <Phone className="w-4 h-4 text-black/40" />
                 <span className="font-mono text-sm text-black/70">
-                  +20 115 055 8310
+                  01150558310
                 </span>
               </div>
               <div className="flex items-center gap-4">
                 <MapPin className="w-4 h-4 text-black/40" />
                 <span className="font-mono text-sm text-black/70">
-                  El Maadi, Cairo, Egypt
+                  Maadi, Cairo, Egypt
                 </span>
               </div>
             </div>

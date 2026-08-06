@@ -16,48 +16,47 @@ gsap.registerPlugin(ScrollTrigger);
 
 const SKILL_CATEGORIES = [
   {
-    title: 'Systems & Infrastructure',
-    icons: [Server, HardDrive],
-    skills: [
-      'Windows Server',
-      'Linux',
-      'Active Directory',
-      'DNS',
-      'DHCP',
-      'Group Policy',
-    ],
-  },
-  {
-    title: 'Microsoft 365 & Exchange',
+    title: 'Exchange & Email',
     icons: [Mail, Cloud],
     skills: [
-      'Exchange Online',
       'Exchange On-Prem',
+      'Microsoft 365',
       'Hybrid Deployment',
       'Mail Flow',
-      'Mailbox Migration',
+      'Mailbox Management',
     ],
   },
   {
-    title: 'Security & Networking',
+    title: 'Servers & Virtualization',
+    icons: [Server, HardDrive],
+    skills: [
+      'Windows Server 2016/2019/2022',
+      'Active Directory',
+      'Group Policy',
+      'VMware ESXi',
+      'Backup & Restore',
+    ],
+  },
+  {
+    title: 'Networking & Security',
     icons: [Shield, Router],
     skills: [
-      'CCNA',
-      'Firewall',
-      'Anti-Spam',
-      'SPF/DKIM/DMARC',
-      'Backup & Recovery',
+      'DNS & DHCP',
+      'VLAN Configuration',
+      'Cisco Switches',
+      'Sophos & FortiGate',
+      'Firewall Policies',
     ],
   },
   {
-    title: 'Automation & Cloud',
+    title: 'Support & Automation',
     icons: [Terminal, CloudCog],
     skills: [
+      'Windows 10/11 Support',
+      'Microsoft Outlook',
       'PowerShell',
-      'Bash',
-      'Azure',
-      'Automation Scripts',
-      'Monitoring',
+      'Remote Support',
+      'Monitoring & Documentation',
     ],
   },
 ];
@@ -185,7 +184,7 @@ export default function SkillsSection() {
             MX &middot; AUTODISCOVER &middot; SPF &middot; DKIM &middot; DMARC
           </p>
           <p className="font-sans text-base text-white/80 mt-1">
-            Expert-level DNS record configuration for secure mail infrastructure
+            Administration of Exchange Server, hybrid Microsoft 365 integration, and secure DNS record configuration.
           </p>
         </div>
       </div>
